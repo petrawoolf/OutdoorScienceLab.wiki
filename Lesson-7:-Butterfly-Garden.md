@@ -47,10 +47,10 @@ What does a butterfly garden provide that helps them survive?
 **How this activity supports Common Core Science Standards**
 
 K–2:
-K-LS1-1: Use observations to describe patterns of what plants and animals (including humans) need to survive. 
+* K-LS1-1: Use observations to describe patterns of what plants and animals (including humans) need to survive. 
 
 3–5: 
-3-LS1-1: Develop models to describe that organisms have unique and diverse life cycles but all have in common birth, growth, reproduction, and death.
+* 3-LS1-1: Develop models to describe that organisms have unique and diverse life cycles but all have in common birth, growth, reproduction, and death.
 
 **Related Lessons:**
 * Lesson 1: Introduction
@@ -64,3 +64,5 @@ K-LS1-1: Use observations to describe patterns of what plants and animals (inclu
 * Lesson 10: Microhabitat Study
 * Lesson 11: Decomposition Detectives
 * Lesson 12: Building a Scale Model of the Solar System
+
+[Lesson 7 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20443005/Lesson.7.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
