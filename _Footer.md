@@ -1,3 +1,1 @@
-Science in the Sunshine! How to Build and Teach From Outdoor Science Learning Labs
-Written by Petra Woolf
-This outdoor science lab curriculum and activities are governed by the Attribution-NonCommercial-ShareAlike 4.0 International license.
+Science in the Sunshine! How to Build and Teach From Outdoor Science Learning Labs. Written by Petra Woolf. This outdoor science lab curriculum and activities are governed by the Attribution-NonCommercial-ShareAlike 4.0 International license.
