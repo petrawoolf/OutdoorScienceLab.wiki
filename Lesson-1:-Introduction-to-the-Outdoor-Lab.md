@@ -36,6 +36,7 @@ K–2:
 * 3-ESS2-1: Represent data in tables and graphical displays to describe typical weather conditions expected during a particular season.
 
 **Related Lessons: **
+
 Lesson 2: Living vs Non-Living Things
 Lesson 3: Soil Discovery and Decomposers
 Lesson 4: Plant Growth
@@ -47,3 +48,5 @@ Lesson 9: Solar Energy Exploration
 Lesson 10: Microhabitat Study
 Lesson 11: Decomposition Detectives
 Lesson 12: Building a Scale Model of the Solar System
+
+[Lesson 1 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20441719/Lesson.1.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
