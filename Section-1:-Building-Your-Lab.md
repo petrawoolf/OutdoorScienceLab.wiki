@@ -20,8 +20,8 @@ I created an easy to follow guide to help anyone build raised bed gardens for us
 
 ### Build Books
 Taking inspiration from Lego, I made a build book template for the raised beds. You can see or download four example PDFs.
-* Example 1: Pollinator Study Lab ([[Download PDF](https://drive.google.com/open?id=1-OJ0mPgBDraMU6f5pVfA8LkhoHqacg-z)]
-* Example 2: Seed Dispersal Lab ([[Download PDF](https://drive.google.com/open?id=1ZS-1PbtI8SXDqD-0XmLj6BWDlxKuNJWk)])
+* Example 1: Pollinator Study Lab ([download PDF](https://drive.google.com/open?id=1-OJ0mPgBDraMU6f5pVfA8LkhoHqacg-z)])
+* Example 2: Seed Dispersal Lab ([download PDF](https://drive.google.com/open?id=1ZS-1PbtI8SXDqD-0XmLj6BWDlxKuNJWk)])
 * Example 3: Plant Growth Lab ([download PDF](https://drive.google.com/open?id=18TOyk9xYm1rxYnRvxXgOiZQV6ftNodAK))
 * Example 4: Weather Study Lab ([download PDF](https://drive.google.com/open?id=1S0s4EMRWat9X2wyQdmDntLNolKYIyV5t))
 
