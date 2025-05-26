@@ -17,7 +17,7 @@
 
 **Activities:**
 
-**Begin with a class discussion: Ask: “What do plants need to grow?” **
+**Begin with a class discussion: Ask: “What do plants need to grow?”**
 * Create a chart of students’ ideas (light, water, soil, space, time, etc.). 
 * Ask: “What happens if one of these things is missing or changed?”
 
@@ -31,7 +31,7 @@
 * In their science journals, have students write a hypothesis: “I think the seeds in ___ will grow the fastest because...” 
 * Have them draw what they think each plant will look like after a week.
 
-**Plant! **
+**Plant!**
 * Each group plants seeds in at least three different conditions, such as: Light vs. shade, dry soil vs. moist soil, sand vs. rich soil, indoor vs. outdoor 
 * Students label each plant area with group name and condition
 * Have the students write down or draw their setup in their science journals ( drawings, seed type, date).
@@ -62,7 +62,7 @@ K–2:
 3–5: 
 * 3-LS3-2: Use evidence to support the explanation that traits can be influenced by the environment.
 
-**Related Lessons: **
+**Related Lessons:**
 * Lesson 1: Introduction
 * Lesson 2: Living vs Non-Living Things
 * Lesson 3: Soil Discovery and Decomposers
