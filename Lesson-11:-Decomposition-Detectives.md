@@ -44,12 +44,12 @@
 * Students should use their science journals to draw or write about decomposition.
 
 **How this activity supports Common Core Science Standards**
-K–2:
 
-K-ESS3-3: Communicate solutions that will reduce the impact of humans on the land, water, air, and/or other living things in the local environment.
+K–2:
+* K-ESS3-3: Communicate solutions that will reduce the impact of humans on the land, water, air, and/or other living things in the local environment.
 
 3–5: 
-5-LS2-1: Develop a model to describe the movement of matter among plants, animals, decomposers, and the environment.
+* 5-LS2-1: Develop a model to describe the movement of matter among plants, animals, decomposers, and the environment.
 
 **Related Lessons:**
 * Lesson 1: Introduction
@@ -63,3 +63,6 @@ K-ESS3-3: Communicate solutions that will reduce the impact of humans on the lan
 * Lesson 9: Solar Energy Exploration
 * Lesson 10: Microhabitat Study
 * Lesson 12: Building a Scale Model of the Solar System
+
+[Lesson 11 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20443048/Lesson.11.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
+
