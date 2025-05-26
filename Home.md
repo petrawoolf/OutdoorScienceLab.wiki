@@ -1,4 +1,4 @@
-# Welcome to the OutdoorScienceLab Lesson Area!
+# Welcome to the Outdoor Science Lab Lesson Area!
 
 In this wiki, you will find a curriculum for an outdoor science lab. It includes 12 lesson plans with activities for two grade ranges, as well as SMART Goals and a description for how the activities fit into the Common Core System. 
 
