@@ -46,6 +46,7 @@
 * Students should use their science journals to draw or write about what they found and how they classified the objects or living things. 
 
 **How this activity supports Common Core Science Standards**
+
 K–2:
 * K-ESS3-1: Use a model to represent the relationship between the needs of different plants or animals and the places they live.
 
@@ -61,9 +62,9 @@ K–2:
 * Lesson 6: Pollinator Patrol
 * Lesson 7: Butterfly Garden
 * Lesson 8: Seed Dispersal
-* Lesson 9: Solar Energy E
-[Lesson 3 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20442959/Lesson.3.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
-xploration
+* Lesson 9: Solar Energy Exploration
 * Lesson 10: Microhabitat Study
 * Lesson 11: Decomposition Detectives
 * Lesson 12: Building a Scale Model of the Solar System
+
+[Lesson 3 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20442959/Lesson.3.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
