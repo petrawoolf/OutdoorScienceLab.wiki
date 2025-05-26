@@ -16,16 +16,19 @@
 * Calculator
 * Tape measure
 
-Activities:
-Begin with a class discussion: Ask: “How far away do you think Neptune is from the Sun?”
-Ask the students if they think the planets are evenly spaced.
-The answer to Neptune is: 2.8 billion miles or 4.5 kilometers
-Explain
-Show a diagram of the solar system not to scale and explain how it may be misleading.
-Explain the sizes of the different planets and how they differ from each other
- Introduce the idea of scale models: using smaller, proportional measurements to represent very large distances.
-Explain that this can be very confusing because when you look at the night sky, everything looks like the same-sized shining dot!
-Make!
+**Activities:**
+
+**Begin with a class discussion: Ask: “How far away do you think Neptune is from the Sun?”**
+* Ask the students if they think the planets are evenly spaced.
+* The answer to Neptune is: 2.8 billion miles or 4.5 kilometers
+
+**Explain**
+* Show a diagram of the solar system not to scale and explain how it may be misleading.
+* Explain the sizes of the different planets and how they differ from each other
+* Introduce the idea of scale models: using smaller, proportional measurements to represent very large distances.
+* Explain that this can be very confusing because when you look at the night sky, everything looks like the same-sized shining dot!
+
+**Make!**
 Students should choose a scale that their solar system should be. This could be 1 inch, 5 inches, etc., but a smaller scale will be easier to manage.
 Assign a planet to each small group. Have students measure and design the planet that is correctly to scale.
 Have students cut out circles and color them to make them look like their assigned planet. Note: I recommend not using the sun. It will be too big, even at a 1 cm. scale.
