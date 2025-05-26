@@ -74,3 +74,5 @@ K–2:
 * Lesson 10: Microhabitat Study
 * Lesson 11: Decomposition Detectives
 * Lesson 12: Building a Scale Model of the Solar System
+
+[Lesson 4 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20442971/Lesson.4.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
