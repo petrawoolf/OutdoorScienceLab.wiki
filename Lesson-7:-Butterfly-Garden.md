@@ -36,7 +36,7 @@
 * Sketch or butterflies or caterpillars they see
 * Use magnifiers to check for: Eggs, caterpillars, chrysalises
 
-**Discuss **
+**Discuss**
 Which butterfly did you see most often? Why do you think it came more often than others?
 Why do monarchs lay their eggs only on certain plants?
 What does a butterfly garden provide that helps them survive?
@@ -52,7 +52,7 @@ K-LS1-1: Use observations to describe patterns of what plants and animals (inclu
 3–5: 
 3-LS1-1: Develop models to describe that organisms have unique and diverse life cycles but all have in common birth, growth, reproduction, and death.
 
-**Related Lessons: **
+**Related Lessons:**
 * Lesson 1: Introduction
 * Lesson 2: Living vs Non-Living Things
 * Lesson 3: Soil Discovery and Decomposers
