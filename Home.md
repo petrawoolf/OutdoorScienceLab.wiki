@@ -5,3 +5,7 @@ In this wiki, you will find a curriculum for an outdoor science lab. It includes
 Each lesson plan has a PDF that you can download for printing.
 
 I designed these to make science learning more accessible and fun for everybody. Hopefully this will make your jobs as teachers a little easier too!
+
+To get started, [read the introduction first](https://github.com/petrawoolf/OutdoorScienceLab/wiki/START-HERE:-Science-in-the-Sunshine!). 
+
+
