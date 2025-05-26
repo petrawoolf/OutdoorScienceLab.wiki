@@ -43,6 +43,7 @@
 * Students should use their science journals to draw or write about the pollinator patrol.
 
 **How this activity supports Common Core Science Standards**
+
 K–2:
 * 2-LS2-1: Plan and conduct an investigation to determine if plants need sunlight and water to grow.
 
