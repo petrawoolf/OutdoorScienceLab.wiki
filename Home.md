@@ -12,5 +12,5 @@ I designed these to make science learning more accessible and fun for everybody.
 
 3. Finally, take a look at the [curriculum and lesson plans](https://github.com/petrawoolf/OutdoorScienceLab/wiki/Section-2:-Curriculum-and-Activities). 
 
-You can also download a PDF of the whole project and all lesson plans here: [GitHub Version - How to Build and Teach From Outdoor Science Learning Labs (1).pdf](https://github.com/user-attachments/files/20443787/GitHub.Version.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.1.pdf)
+You can also download a PDF of the whole project and all lesson plans here: [How to Build and Teach From Outdoor Science Learning Labs (1).pdf](https://github.com/user-attachments/files/20443787/GitHub.Version.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.1.pdf)
 
