@@ -44,10 +44,10 @@
 
 **How this activity supports Common Core Science Standards**
 K–2:
-2-LS4-1: Make observations of plants and animals to compare the diversity of life in different habitats.
+* 2-LS4-1: Make observations of plants and animals to compare the diversity of life in different habitats.
 
 3–5: 
-3-LS4-3: Construct an argument with evidence that in a particular habitat some organisms can survive well, some survive less well, and some cannot survive at all.
+* 3-LS4-3: Construct an argument with evidence that in a particular habitat some organisms can survive well, some survive less well, and some cannot survive at all.
 
 **Related Lessons:**
 * Lesson 1: Introduction
@@ -62,3 +62,7 @@ K–2:
 * Lesson 10: Microhabitat Study
 * Lesson 11: Decomposition Detectives
 * Lesson 12: Building a Scale Model of the Solar System
+
+[Lesson 10 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20443023/Lesson.10.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
+
+
