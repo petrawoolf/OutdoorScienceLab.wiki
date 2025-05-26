@@ -54,11 +54,11 @@
 **How this activity supports Common Core Science Standards**
 
 K–2:
-2-LS2-1: Plan and conduct an investigation to determine if plants need sunlight and water to grow.
+* 2-LS2-1: Plan and conduct an investigation to determine if plants need sunlight and water to grow.
 
 
 3–5:
-3-LS1-1: Develop models to describe that organisms have unique and diverse life cycles but all have in common birth, growth, reproduction, and death.
+* 3-LS1-1: Develop models to describe that organisms have unique and diverse life cycles but all have in common birth, growth, reproduction, and death.
 
 **Related Lessons:**
 * Lesson 1: Introduction
