@@ -20,13 +20,13 @@
 * Water
 * Bursting pods
 
-**Seed scavenger hunt **
+**Seed scavenger hunt**
 * Look for wildflowers, grasses, or weeds with visible seed pods or floating seeds.
 * In their science journals, students should sketch interesting seeds.
 * Use magnifying glasses to look closely at wisps, wings, or pods.
 * Observe any wildlife interactions, such as birds eating seeds, ants near pods.
 
-**Classify and Record **
+**Classify and Record**
 * Students should sort seeds into categories for how they are disbursed: wind, animal, mechanical (bursting pods).
 * Make a class chart to show what the students found and classified.
 
@@ -47,7 +47,7 @@ K–2:
 
 * 3-LS4-3: Construct an argument with evidence that in a particular habitat some organisms can survive well, some survive less well, and some cannot survive at all.
 
-**Related Lessons: **
+**Related Lessons:**
 * Lesson 1: Introduction
 * Lesson 2: Living vs Non-Living Things
 * Lesson 3: Soil Discovery and Decomposers
