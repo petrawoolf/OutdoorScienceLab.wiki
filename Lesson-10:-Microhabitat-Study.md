@@ -43,6 +43,7 @@
 
 
 **How this activity supports Common Core Science Standards**
+
 K–2:
 * 2-LS4-1: Make observations of plants and animals to compare the diversity of life in different habitats.
 
