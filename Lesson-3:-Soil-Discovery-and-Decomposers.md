@@ -61,7 +61,9 @@ K–2:
 * Lesson 6: Pollinator Patrol
 * Lesson 7: Butterfly Garden
 * Lesson 8: Seed Dispersal
-* Lesson 9: Solar Energy Exploration
+* Lesson 9: Solar Energy E
+[Lesson 3 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20442959/Lesson.3.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
+xploration
 * Lesson 10: Microhabitat Study
 * Lesson 11: Decomposition Detectives
 * Lesson 12: Building a Scale Model of the Solar System
