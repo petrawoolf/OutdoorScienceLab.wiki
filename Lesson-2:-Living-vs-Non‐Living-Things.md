@@ -27,7 +27,7 @@
 * Chart student answers on a whiteboard or large paper. Answers might be things like: eats, breathes, grows, moves. 
 * Introduce the idea of “once-living” — things that were once part of living organisms (paper from trees, bone, feathers). Show a few mystery objects (leaf, rock, feather, plastic cap) and ask students to guess if each is living, non-living, or once-living — and why.
 
-*** Explain: Characteristics of Living Things**
+** Explain: Characteristics of Living Things**
 
 * All living things: 
 * Are made of cells 
@@ -36,7 +36,7 @@
 * Respond to their environment 
 * Need air, water, and energy
 
-*** Explore! **
+** Explore! **
 
 * Students in small groups work together to find and classify 5 of each category.
 * Give each group a clipboard, magnifier, and sorting mat or bucket.
@@ -47,7 +47,7 @@
 * Each group uses their mat or bucket to sort the items and explain their choices.
 * Ask questions, like: Why do you think this is living? What signs of life does it show? Why is this considered once-living? Can a non-living thing ever become living?
 
-*** Reflection**
+** Reflection**
 
 * Students should use their science journals to draw or write about what they found and how they classified the objects or living things.
 
