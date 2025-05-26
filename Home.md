@@ -8,4 +8,8 @@ I designed these to make science learning more accessible and fun for everybody.
 
 To get started, [read the introduction first](https://github.com/petrawoolf/OutdoorScienceLab/wiki/START-HERE:-Science-in-the-Sunshine!). 
 
+Then, [read this section](https://github.com/petrawoolf/OutdoorScienceLab/wiki/Section-1:-Building-Your-Lab) about how to build your outdoor science lab. This includes visual Build Books to make it easier for you to build sections of your lab.
+
+Finally, take a look at the curriculum and lesson plans. 
+
 
