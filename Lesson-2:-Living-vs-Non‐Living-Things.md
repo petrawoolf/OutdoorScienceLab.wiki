@@ -60,16 +60,16 @@ K–2:
 3–5:
 3-LS1-1: Develop models to describe that organisms have unique and diverse life cycles but all have in common birth, growth, reproduction, and death.
 
-**Related Lessons: **
-Lesson 1: Introduction
-Lesson 3: Soil Discovery and Decomposers
-Lesson 4: Plant Growth
-Lesson 5: Wind Direction and Study
-Lesson 6: Pollinator Patrol
-Lesson 7: Butterfly Garden
-Lesson 8: Seed Dispersal
-Lesson 9: Solar Energy Exploration
-Lesson 10: Microhabitat Study
-Lesson 11: Decomposition Detectives
-Lesson 12: Building a Scale Model of the Solar System
+**Related Lessons:**
+* Lesson 1: Introduction
+* Lesson 3: Soil Discovery and Decomposers
+* Lesson 4: Plant Growth
+* Lesson 5: Wind Direction and Study
+* Lesson 6: Pollinator Patrol
+* Lesson 7: Butterfly Garden
+* Lesson 8: Seed Dispersal
+* Lesson 9: Solar Energy Exploration
+* Lesson 10: Microhabitat Study
+* Lesson 11: Decomposition Detectives
+* Lesson 12: Building a Scale Model of the Solar System
 
