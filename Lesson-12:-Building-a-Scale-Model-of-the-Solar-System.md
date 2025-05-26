@@ -1,16 +1,21 @@
-Lesson 12: Building a Scale Model of the Solar System 
-Timing: Year Round
-Objective: To help students understand the vast size of the solar system and learn how to use scaling to represent large distances and objects.
-SMART Learning Goals:
-K-2nd Grade: Students will draw planets for a class model and take the appropriate number of steps from the center to show how far it is from the sun. Each planet will be different (to scale).
-3rd - 5th Grade: Students will help build a scale model of the solar system, calculate distances with the group, and write 3-5 facts about the planet’s size and location.
-Materials:
-Paper
-Scissors 
-Colored markers and pencils
-Science journal
-Calculator
-Tape measure
+# Lesson 12: Building a Scale Model of the Solar System 
+
+### Timing: Year Round
+
+**Objective: To help students understand the vast size of the solar system and learn how to use scaling to represent large distances and objects.**
+
+**SMART Learning Goals:**
+* K-2nd Grade: Students will draw planets for a class model and take the appropriate number of steps from the center to show how far it is from the sun. Each planet will be different (to scale).
+* 3rd - 5th Grade: Students will help build a scale model of the solar system, calculate distances with the group, and write 3-5 facts about the planet’s size and location.
+
+**Materials:**
+* Paper
+* Scissors 
+* Colored markers and pencils
+* Science journal
+* Calculator
+* Tape measure
+
 Activities:
 Begin with a class discussion: Ask: “How far away do you think Neptune is from the Sun?”
 Ask the students if they think the planets are evenly spaced.
