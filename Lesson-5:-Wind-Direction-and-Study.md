@@ -17,7 +17,7 @@
 
 **Activities:**
 
-**Begin with a class discussion: Ask: “Why do we have weather?”
+**Begin with a class discussion: Ask: “Why do we have weather?”**
 * Create a chart of students’ ideas 
 * Ask: “What would happen if suddenly it didn't rain?”
 
