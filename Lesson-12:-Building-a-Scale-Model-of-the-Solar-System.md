@@ -47,6 +47,7 @@
 * Students should use their science journals to write or sketch about the distance of the planets and how scaling helps them understand where our planets are placed.
 
 **How this activity supports Common Core Science Standards**
+
 K–2:
 * K-ESS3-1: Use a model to represent the relationship between the needs of different plants or animals and the places they live.
 
@@ -66,3 +67,7 @@ K–2:
 * Lesson 9: Solar Energy Exploration
 * Lesson 10: Microhabitat Study
 * Lesson 11: Decomposition Detectives
+
+[Lesson 12 - How to Build and Teach From Outdoor Science Learning Labs.pdf](https://github.com/user-attachments/files/20443053/Lesson.12.-.How.to.Build.and.Teach.From.Outdoor.Science.Learning.Labs.pdf)
+
+
