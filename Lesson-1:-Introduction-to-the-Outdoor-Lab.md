@@ -25,6 +25,7 @@
 * For older students, write a short journal entry about things they noticed
 
 **How this activity supports Common Core Science Standards**
+
 K–2:
 * K-ESS2-1: Use and share observations of local weather conditions to describe patterns over time.
 * K-PS3-1: Make observations to determine the effect of sunlight on Earth's surface.
